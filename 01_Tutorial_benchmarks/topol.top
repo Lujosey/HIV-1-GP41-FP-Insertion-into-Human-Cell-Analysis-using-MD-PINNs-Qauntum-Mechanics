@@ -1,7 +1,6 @@
 ;
 ;	File 'topol.top' was generated
 ;	By user: unknown (1000)
-;	On host: AIRCON-LP023
 ;	At date: Wed Jul  8 23:10:24 2026
 ;
 ;	This is a standalone topology file
@@ -11,7 +10,7 @@
 ;	
 ;	Executable:   /usr/bin/gmx
 ;	Data prefix:  /usr
-;	Working dir:  /mnt/c/Users/ematare.AIRCON/Documents/PhD 2026/Simulations/01_hewl_benchmark
+;	Working dir:  /insert your own username directory
 ;	Command line:
 ;	  gmx pdb2gmx -f 1aki_clean.pdb -o hewl_processed.gro -p topol.top -water spce
 ;	Force field was read from the standard GROMACS share directory.
