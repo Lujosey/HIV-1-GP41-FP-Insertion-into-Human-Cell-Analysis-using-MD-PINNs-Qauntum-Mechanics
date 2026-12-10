@@ -9,8 +9,7 @@ Resolving the entropic-enthalpic compensation during membrane insertion—where 
 • Physics-Informed Neural Networks (PINNs): Instead of relying purely on brute-force trajectory sampling, PINNs allow you to encode governing physical laws—such as the Fokker-Planck equation, Smoluchowski diffusion, or continuum membrane elasticity (Helfrich Hamiltonian)—directly into the loss function to reconstruct the high-dimensional free-energy surface and transition rates from sparse data.
 • Mechanobiological Digital Twin: Tying the molecular insertion energetics to mesoscale membrane mechanics (curvature stress, stalk formation, and gp41 six-helix bundle refolding forces) creates a predictive model capable of testing how membrane tension, lipid composition (e.g., cholesterol rafts), or fusion inhibitors alter the barrier.
 
-Key Technical Challenges You Will Likely Navigate
-
+### 1.2 Key Technical Challenges likely to be navigated
 • Scale Bridging: Ensuring thermodynamic consistency when passing parameters from quantum-corrected atomistic simulations into continuum mechanobiological models without double-counting entropic contributions.
 • PINN Training Stability: High-dimensional PDEs governing stochastic dynamics often suffer from stiff gradients and competing loss terms (data loss vs. physics residual loss), requiring adaptive weighting schemes or causal training.
 • Collective Variable (CV) Selection: Capturing both peptide conformational changes (e.g., \(\alpha \)-helix to \(\beta \)-sheet transitions at high peptide-to-lipid ratios) and local lipid bilayer deformation simultaneously.
