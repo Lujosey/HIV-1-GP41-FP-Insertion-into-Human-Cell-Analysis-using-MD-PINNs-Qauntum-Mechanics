@@ -1,4 +1,5 @@
 
+## 1.0 Research Project Overview
 This research work is still embryonic but seeks to bridge structural virology, statistical mechanics, quantum-level chemical accuracy, and scientific machine learning to solve one of the hardest multi-scale problems in biophysics: capturing the free-energy landscape of HIV-1 gp41 fusion peptide insertion into the host membrane.
 Resolving the entropic-enthalpic compensation during membrane insertion—where lipid tail disordering fights against hydrophobic burial and peptide conformational entropy—is notoriously intractable with standard classical Molecular Dynamics (MD) due to timescale limitations and force-field polarization approximations.
 
