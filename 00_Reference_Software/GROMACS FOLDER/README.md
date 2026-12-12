@@ -70,12 +70,11 @@ Use code with caution.
 • When it asks "Do you want to continue? [Y/n]", type Y and press Enter.
 
 4. Verify the Installation
-
-Once the text stops scrolling, check if it worked by typing:
-bash
-gmx
-Use code with caution.
+Once the stops scrolling, check if it worked by typing:
+bash: gmx
+Use code with caution
 If you see a logo made of text and a quote at the bottom, congratulations! You have successfully installed GROMACS.
+
 ---
 Now, to actually use it, you need to get your files (like the ones from that zip or any protein files you have) into this Linux window.
 
